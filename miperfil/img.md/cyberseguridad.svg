@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="15" x2="730" y2="285" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#211633"/>
+      <stop offset="1" stop-color="#38264F"/>
+    </linearGradient>
+    <linearGradient id="lock" x1="270" y1="90" x2="460" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BFA4FF"/>
+      <stop offset="1" stop-color="#9674DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="92" cy="61" r="2" fill="#F5F3FA"/>
+  <circle cx="165" cy="224" r="2" fill="#A0F0C8"/>
+  <circle cx="670" cy="70" r="2" fill="#BFA4FF"/>
+  <circle cx="625" cy="242" r="2" fill="#F5F3FA"/>
+  <path d="M56 113L60 103L64 113L74 117L64 121L60 131L56 121L46 117L56 113Z" fill="#A0F0C8"/>
+  <path d="M692 166L695 158L698 166L706 169L698 172L695 180L692 172L684 169L692 166Z" fill="#BFA4FF"/>
+
+  <text x="42" y="58" fill="#A0F0C8" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">CIBERSEGURIDAD · NIVEL: APRENDIENDO</text>
+  <text x="42" y="91" fill="#F5F3FA" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">¡Contraseña protegida!</text>
+  <text x="42" y="119" fill="#D1C9DF" font-family="Arial, Helvetica, sans-serif" font-size="14">El guardián se toma muy en serio su trabajo.</text>
+
+  <path d="M336 130V108C336 78.1766 360.177 54 390 54C419.823 54 444 78.1766 444 108V130" stroke="#A0F0C8" stroke-width="14" stroke-linecap="round"/>
+  <rect x="293" y="122" width="194" height="133" rx="24" fill="url(#lock)"/>
+  <circle cx="359" cy="174" r="8" fill="#211633"/>
+  <circle cx="421" cy="174" r="8" fill="#211633"/>
+  <path d="M364 205C373 215 407 215 416 205" stroke="#211633" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="390" cy="186" r="6" fill="#A0F0C8"/>
+  <path d="M390 190V204" stroke="#A0F0C8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M309 145L316 139M471 145L464 139" stroke="#F5F3FA" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M551 157C557 143 578 141 586 155L593 168L610 171L615 184L600 190L590 204L576 200L566 207L554 201L550 188L539 182L543 169L551 157Z" fill="#A0F0C8"/>
+  <circle cx="566" cy="169" r="3" fill="#211633"/>
+  <circle cx="579" cy="169" r="3" fill="#211633"/>
+  <path d="M566 179C570 182 575 182 579 179" stroke="#211633" stroke-width="2" stroke-linecap="round"/>
+  <path d="M555 154L550 145M583 153L589 145" stroke="#A0F0C8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M540 151L527 140M602 155L616 147" stroke="#BFA4FF" stroke-width="2" stroke-dasharray="3 5"/>
+  <text x="518" y="233" fill="#F5F3FA" font-family="Arial, Helvetica, sans-serif" font-size="13">¿La contraseña?</text>
+  <text x="518" y="251" fill="#A0F0C8" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Ni yo me la sé.</text>
+
+  <rect x="43" y="246" width="179" height="27" rx="13.5" fill="#F5F3FA" fill-opacity=".08"/>
+  <circle cx="60" cy="259.5" r="4" fill="#A0F0C8"/>
+  <text x="73" y="264" fill="#F5F3FA" font-family="Arial, Helvetica, sans-serif" font-size="11">Acceso no autorizado: denegado</text>
+</svg>
